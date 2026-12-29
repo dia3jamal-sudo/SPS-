@@ -32,6 +32,7 @@ details{border-top:1px solid var(--line)}summary{font-weight:600;font-size:19px;
 @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:680px){.two{grid-template-columns:minmax(0,1fr)}}
+.bk{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}.bk img{width:100%;max-width:360px;height:auto;justify-self:center;box-shadow:0 12px 32px #0005;border-radius:4px}.bk .cta{margin-top:20px}@media(max-width:680px){.bk{grid-template-columns:minmax(0,1fr)}.bk img{max-width:240px}}
 .dk{background:var(--dk);color:#f3f2ef}.dk ol{margin-top:12px}.dk .grid{margin-top:14px}.cta{display:inline-block;background:var(--dk);color:#fff;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:6px;margin-bottom:12px}#kontakt .cta{background:var(--or);color:var(--dk)}
 svg,pre,code{direction:ltr;unicode-bidi:isolate}pre{text-align:left}html[lang=de] .k,html[lang=ckb] .d{display:none}html[lang=ckb] body{line-height:1.75}html[lang=ckb] h1,html[lang=ckb] h2{line-height:1.35}
 .sw{display:flex;border:2px solid var(--dk);border-radius:8px;overflow:hidden;direction:ltr}.sw button{border-radius:0;min-height:44px;padding:0 18px;background:none;color:var(--dk)}.sw button[aria-pressed=true]{background:var(--dk);color:#fff}
