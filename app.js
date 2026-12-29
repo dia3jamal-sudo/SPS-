@@ -14,10 +14,6 @@ const press=(k,v,r,msg)=>()=>{I[k]=v;scan();for(const q of['s0','s1','s2'])$(q).
 for(const e of['start','start2'])$(e).onclick=press('s',1,0,'s1');
 for(const e of['stop','stop2'])$(e).onclick=press('p',0,1,'s2');
 scan();requestAnimationFrame(loop)}
-{// Sprache wechseln: Deutsch / Sorani
-const R=document.documentElement,b={de:document.getElementById('de'),ckb:document.getElementById('ku')};
-const go=l=>{R.lang=l;R.dir=l==='ckb'?'rtl':'ltr';for(const k in b)b[k].setAttribute('aria-pressed',k===l)};
-for(const k in b)b[k].onclick=()=>go(k);go(R.lang)}
 {// Weitere Beispielprogramme
 const $=i=>document.getElementById(i),set=(i,v)=>$(i).classList.toggle('on',!!v),on=i=>$(i).getAttribute('aria-pressed')==='true';
 for(const i of['la','lb','ton','amp','val'])$(i).onclick=()=>$(i).setAttribute('aria-pressed',!on(i));
