@@ -51,10 +51,11 @@ table{width:100%;border-collapse:collapse}th,td{text-align:start;padding:10px 8p
 @media(min-width:1001px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .vis li span{display:inline}.or{background:linear-gradient(100deg,#ab8bff 10%,#ff7ab8 90%)}[dir=rtl] .or,footer.or{background:linear-gradient(260deg,#ab8bff 10%,#ff7ab8 90%)}[dir=rtl] footer.or{background:linear-gradient(100deg,#ab8bff 10%,#ff7ab8 90%)}
 ol li:nth-child(even){background:#ff7ab8}dl div:nth-child(even){border-color:#ff7ab8}thead th{border-color:#ff7ab8}.bar b{background:linear-gradient(90deg,#ab8bff,#ff7ab8)}#as .on,#kontakt .cta{background:#ff7ab8}
-:root{--bg:light-dark(#c9adff,#2b1457);--soft:light-dark(#ff9fcd,#5a1648);--line:light-dark(#8a6fc0,#8d6fc4);--on:light-dark(#00703a,#3ddc84);--pan:light-dark(#f3ebff,#1b0d38)}
-.vis,#kop{background:var(--pan)!important}.bar{background:light-dark(#d9c7ff,#3d2470)}
-ol li,ol li:nth-child(even){background:light-dark(#2b1457,#ab8bff);color:light-dark(#fff,#17181a)}ol li:nth-child(even){background:light-dark(#7a1254,#ff7ab8)}
-.dk{background:#2b1457}.dk ol li{background:#ab8bff;color:#17181a}.dk ol li:nth-child(even){background:#ff7ab8}
-dl div,dl div:nth-child(even),thead th{border-color:currentColor}
-.cta,#kontakt .cta{background:light-dark(#2b1457,#fff);color:light-dark(#fff,#17181a)}
-pre{background:#1b0d38}
+:root{color-scheme:light!important;--bg:#fdf7ea;--soft:#f5ead6;--line:#d8c8b0;--on:#008a45;--pan:#fffdf7;--hl:#cdb6ff}
+.or,[dir=rtl] .or,footer.or,[dir=rtl] footer.or{background:linear-gradient(100deg,#ab8bff 45%,#d79af0)}[dir=rtl] .or{background:linear-gradient(260deg,#ab8bff 45%,#d79af0)}
+h2 span,article h3 span,.gap span{background:linear-gradient(transparent 56%,var(--hl) 56%,var(--hl) 92%,transparent 92%);padding-inline:.12em;margin-inline:-.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h1 span{background:linear-gradient(transparent 58%,#fdf7ea99 58%,#fdf7ea99 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.vis,#kop{background:var(--pan)!important;border:1px solid var(--line)}.bar{background:#eadfff}.bar b,#as .on{background:#ab8bff}
+ol li:nth-child(even){background:#cdb6ff}dl div,dl div:nth-child(even),thead th{border-color:#ab8bff}
+.dk{background:#2b1457;--hl:#7a55d6}pre{background:#211040}
+.cta,#kontakt .cta{background:#2b1457;color:#fff}
