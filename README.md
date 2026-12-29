@@ -1,5 +1,9 @@
-# SPS einfach erklärt
+# Dia lernt SPS
 
-Lernseite für Anfänger über speicherprogrammierbare Steuerungen (SPS), mit interaktiver Förderband-Simulation.
+Zweisprachige Lernseite (Deutsch und Kurdisch/Sorani) über speicherprogrammierbare Steuerungen (SPS).
 
-Die Website ist die Datei `index.html`. Schrift: Barlow (SIL Open Font License 1.1).
+- `index.html`: Startseite, öffnet auf Deutsch
+- `ckb.html`: dieselbe Seite, öffnet auf Sorani
+- `style.css`, `app.js`: Gestaltung und Simulationen
+
+Schriften: Barlow und Noto Sans Arabic (SIL Open Font License 1.1).
