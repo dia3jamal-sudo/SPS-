@@ -4,7 +4,7 @@
 @font-face{font-family:"Noto Sans Arabic";font-weight:400;font-display:swap;src:url(fonts/noto-arabic-400.woff2) format("woff2")}
 @font-face{font-family:"Noto Sans Arabic";font-weight:600;font-display:swap;src:url(fonts/noto-arabic-600.woff2) format("woff2")}
 @font-face{font-family:"Noto Sans Arabic";font-weight:700;font-display:swap;src:url(fonts/noto-arabic-700.woff2) format("woff2")}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1d1f);--ink:light-dark(#17181a,#f3f2ef);--soft:light-dark(#eceae5,#2a2b2e);--line:light-dark(#c9c6bf,#4a4b4f);--on:light-dark(#008a45,#3ddc84);--or:#ff7d33;--dk:#17181a}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1d1f);--ink:light-dark(#17181a,#f3f2ef);--soft:light-dark(#eceae5,#2a2b2e);--line:light-dark(#c9c6bf,#4a4b4f);--on:light-dark(#008a45,#3ddc84);--or:#ab8bff;--dk:#17181a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
@@ -49,3 +49,5 @@ code{font:600 15px ui-monospace,Consolas,monospace}
 table{width:100%;border-collapse:collapse}th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line)}thead th{border-bottom:2px solid var(--or)}.wb{direction:ltr}.wb td:last-child,.wb th:last-child{text-align:right;font-size:18px}
 .big{font-size:24px;font-weight:700;margin-bottom:4px}footer a{color:inherit;font-weight:600;line-height:44px;margin-inline-end:20px}
 @media(min-width:1001px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.vis li span{display:inline}.or{background:linear-gradient(100deg,#ab8bff 10%,#ff7ab8 90%)}[dir=rtl] .or,footer.or{background:linear-gradient(260deg,#ab8bff 10%,#ff7ab8 90%)}[dir=rtl] footer.or{background:linear-gradient(100deg,#ab8bff 10%,#ff7ab8 90%)}
+ol li:nth-child(even){background:#ff7ab8}dl div:nth-child(even){border-color:#ff7ab8}thead th{border-color:#ff7ab8}.bar b{background:linear-gradient(90deg,#ab8bff,#ff7ab8)}#as .on,#kontakt .cta{background:#ff7ab8}

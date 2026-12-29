@@ -1,4 +1,4 @@
-# Dia lernt SPS
+# SPS mit Dia
 
 Zweisprachige Lernseite (Deutsch und Kurdisch/Sorani) über speicherprogrammierbare Steuerungen (SPS).
 
